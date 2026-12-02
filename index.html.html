@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Learn Computer Basics | AMS</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#F3F1FF;--ink:#1E1B4B;--muted:#4B4A7A;--card:#FFFFFF;--a:#2563EB;--b:#7C3AED;--line:#DDD6FE;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14122F;--ink:#EDEBFF;--muted:#BDB8F0;--card:#1F1C4A;--a:#93C5FD;--b:#C4B5FD;--line:#3B3680;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14122F;--ink:#EDEBFF;--muted:#BDB8F0;--card:#1F1C4A;--a:#93C5FD;--b:#C4B5FD;--line:#3B3680;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,Arial,sans-serif;line-height:1.6;font-size:18px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:6px;padding:12px 20px;overflow-x:auto;white-space:nowrap}
+nav b{margin-right:auto;font-weight:800;color:var(--b);padding:6px 0}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:6px 12px;border-radius:99px}
+nav a:hover{background:var(--line)}
+.hero{background:linear-gradient(135deg,#1E1B4B,#5B21B6 60%,#2563EB);color:#F3F1FF;text-align:center;padding:96px 24px}
+.hero .big{font-size:88px;line-height:1}
+.hero h1{font-size:clamp(40px,8vw,84px);font-weight:800;line-height:1.1;margin:16px 0}
+.hero p{font-size:clamp(18px,3vw,24px);max-width:640px;margin:0 auto 28px;color:#DDD6FE}
+.btn{display:inline-block;background:#fff;color:#4C1D95;font-weight:800;text-decoration:none;padding:14px 32px;border-radius:99px}
+.tagline{display:inline-block;margin-top:20px;font-weight:800;letter-spacing:.2em;color:#93C5FD}
+section{max-width:1040px;margin:0 auto;padding:72px 24px 8px}
+h2{font-size:clamp(32px,5vw,52px);font-weight:800;line-height:1.15;margin:0 0 8px;color:var(--b)}
+.lead{color:var(--muted);font-size:20px;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--b);border-radius:20px;padding:24px}
+.card .ic{font-size:44px;line-height:1}
+.card h3{font-size:22px;margin:8px 0 6px;color:var(--a)}
+.card p,.card li{margin:0;color:var(--muted)}
+.card ul{margin:0;padding-left:22px}
+.keys{font-size:26px;font-weight:800;color:var(--b);margin:0 0 4px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px 16px 68px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:12px;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#2563EB,#7C3AED);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.note{background:var(--card);border-left:6px solid var(--a);border-radius:12px;padding:16px 20px;margin-top:16px;color:var(--muted)}
+footer{margin-top:72px;background:linear-gradient(135deg,#1E1B4B,#5B21B6);color:#F3F1FF;text-align:center;padding:56px 24px}
+footer h2{color:#fff}
+</style>
+</head>
+<body>
+<nav><b>💻 AMS</b><a href="#what">Computer</a><a href="#parts">Parts</a><a href="#word">Word</a><a href="#excel">Excel</a><a href="#internet">Internet</a><a href="#typing">Typing</a><a href="#shortcuts">Shortcuts</a><a href="#tips">Tips</a></nav>
+
+<header class="hero">
+<div class="big">💻</div>
+<h1>Learn Computer Basics</h1>
+<p>A simple guide for first-time students. Easy words, short steps, and daily practice.</p>
+<a class="btn" href="#what">Start Learning</a><br>
+<span class="tagline">AMS</span>
+</header>
+
+<section id="what">
+<h2>What is a Computer?</h2>
+<p class="lead">A computer is an electronic machine that helps us every day.</p>
+<div class="grid">
+<div class="card"><div class="ic">⌨️</div><h3>Input</h3><p>You give information with the keyboard or mouse.</p></div>
+<div class="card"><div class="ic">🧠</div><h3>Process</h3><p>The computer works on the information very fast.</p></div>
+<div class="card"><div class="ic">🖥️</div><h3>Output</h3><p>You see the answer on the screen or on paper.</p></div>
+</div>
+<div class="note">A computer helps us write, learn, calculate and play. It is fast and never gets tired.</div>
+</section>
+
+<section id="parts">
+<h2>Parts of Computer</h2>
+<p class="lead">Know each part and what it does.</p>
+<div class="grid">
+<div class="card"><div class="ic">🖥️</div><h3>Monitor</h3><p>Shows pictures and words.</p></div>
+<div class="card"><div class="ic">⌨️</div><h3>Keyboard</h3><p>Type letters and numbers.</p></div>
+<div class="card"><div class="ic">🖱️</div><h3>Mouse</h3><p>Point and click.</p></div>
+<div class="card"><div class="ic">🧠</div><h3>CPU</h3><p>The brain of the computer.</p></div>
+<div class="card"><div class="ic">🔊</div><h3>Speakers</h3><p>Play sound and music.</p></div>
+<div class="card"><div class="ic">🖨️</div><h3>Printer</h3><p>Prints on paper.</p></div>
+</div>
+</section>
+
+<section id="word">
+<h2>📝 MS Word Basics</h2>
+<p class="lead">Word is used to write letters, homework and notes.</p>
+<ol class="steps">
+<li>Open Word and click <b>Blank document</b>.</li>
+<li>Type your text with the keyboard.</li>
+<li>Use <b>Bold</b>, <i>Italic</i> and <u>Underline</u> to make text clear.</li>
+<li>Change the font size and colour.</li>
+<li>Save your work with <b>Ctrl + S</b>.</li>
+</ol>
+</section>
+
+<section id="excel">
+<h2>📊 MS Excel Basics</h2>
+<p class="lead">Excel is used for numbers, tables and simple charts.</p>
+<div class="grid">
+<div class="card"><h3>Rows and Columns</h3><p>Rows go across. Columns go up and down.</p></div>
+<div class="card"><h3>Cell</h3><p>A cell is where a row meets a column, like A1.</p></div>
+<div class="card"><h3>Add Numbers</h3><p>Type <b>=SUM(A1:A5)</b> to add cells A1 to A5.</p></div>
+</div>
+</section>
+
+<section id="internet">
+<h2>🌐 Internet and Email Basics</h2>
+<p class="lead">Find answers and send messages online.</p>
+<div class="grid">
+<div class="card"><div class="ic">🌐</div><h3>Internet</h3><ul><li>Open a browser like Chrome</li><li>Type your question in the search box</li><li>Click a safe website</li></ul></div>
+<div class="card"><div class="ic">✉️</div><h3>Email</h3><ul><li>You need an email address</li><li>Write To, Subject and Message</li><li>Click Send</li></ul></div>
+</div>
+</section>
+
+<section id="typing">
+<h2>⌨️ Typing Speed Practice</h2>
+<p class="lead">Good typing saves time. Practise a little every day.</p>
+<ol class="steps">
+<li>Sit straight and relax your hands.</li>
+<li>Keep fingers on the home keys: <b>A S D F</b> and <b>J K L ;</b></li>
+<li>Look at the screen, not at the keys.</li>
+<li>Practise for 15 minutes every day.</li>
+</ol>
+</section>
+
+<section id="shortcuts">
+<h2>Computer Shortcuts</h2>
+<p class="lead">Press these keys together to work faster.</p>
+<div class="grid">
+<div class="card"><p class="keys">Ctrl + C</p><p>Copy</p></div>
+<div class="card"><p class="keys">Ctrl + V</p><p>Paste</p></div>
+<div class="card"><p class="keys">Ctrl + X</p><p>Cut</p></div>
+<div class="card"><p class="keys">Ctrl + Z</p><p>Undo a mistake</p></div>
+<div class="card"><p class="keys">Ctrl + S</p><p>Save your work</p></div>
+<div class="card"><p class="keys">Ctrl + P</p><p>Print</p></div>
+</div>
+</section>
+
+<section id="tips">
+<h2>🌟 Daily Practice Tips</h2>
+<p class="lead">Small steps every day make you strong.</p>
+<ol class="steps">
+<li>Practise a little every day.</li>
+<li>Do not be afraid of mistakes.</li>
+<li>Try Word, Excel and typing each week.</li>
+<li>Ask your teacher when you are stuck.</li>
+</ol>
+</section>
+
+<footer>
+<div style="font-size:64px">🎉</div>
+<h2>Thank You!</h2>
+<p>Keep learning. Keep practising.</p>
+<span class="tagline">AMS</span>
+</footer>
+</body>
+</html>
